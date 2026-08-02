@@ -10,7 +10,7 @@ Passionate about building efficient CRM solutions, automating business processes
   <a href="https://www.linkedin.com/in/mohamed-hassan-elwahsh">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="[https://trailhead.salesforce.com](https://www.salesforce.com/trailblazer/mohamed-hassan-elwahsh)">
+  <a href="https://www.salesforce.com/trailblazer/mohamed-hassan-elwahsh">
     <img src="https://img.shields.io/badge/Trailhead-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
   </a>
 </p>
