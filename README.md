@@ -48,7 +48,6 @@ Passionate about building efficient CRM solutions, automating business processes
 
 - JavaScript
 - React
-- Next.js
 - HTML
 - CSS
 
