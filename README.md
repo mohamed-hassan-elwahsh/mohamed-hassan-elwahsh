@@ -2,16 +2,22 @@
 
 # Hi, I'm Mohamed Hassan 👋
 
-### Aspiring Salesforce Administrator | CRM Enthusiast | Open to Work
+### Salesforce Developer & Agentforce Intern @ Clouding AI | Claude Certified Developer (CCDV-F)
 
-Passionate about building efficient CRM solutions, automating business processes, and continuously learning Salesforce technologies.
+Computer & Information Sciences Graduate (Zagazig University, 2026) building scalable CRM solutions and AI-powered agents on the **Salesforce Platform**, bridging declarative administration, Apex development, and modern AI engineering.
 
 <p>
   <a href="https://www.linkedin.com/in/mohamed-hassan-elwahsh">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://www.salesforce.com/trailblazer/mohamed-hassan-elwahsh">
-    <img src="https://img.shields.io/badge/Trailhead-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Trailhead-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Trailhead"/>
+  </a>
+  <a href="https://www.credly.com/badges/bf84e598-3423-48cc-848a-0bbf746e8baa/public_url">
+    <img src="https://img.shields.io/badge/Claude_Certified_(CCDV--F)-Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Credly Badge"/>
+  </a>
+  <a href="mailto:mohamedhassanmhe1@gmail.com">
+    <img src="https://img.shields.io/badge/Email-mohamedhassanmhe1@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
@@ -19,86 +25,56 @@ Passionate about building efficient CRM solutions, automating business processes
 
 ---
 
-# 👨‍💻 About Me
+## 👨‍💻 About Me
 
-- 🎓 Bachelor's Degree in Computer and Information Sciences, Zagazig University
-- ☁️ Aspiring Salesforce Administrator
-- 📚 Learning Salesforce through Trailhead, hands-on projects, and Developer Edition
-- 🔄 Interested in CRM, Automation, Data Security, and Business Process Optimization
-- 🌱 Always learning and improving my Salesforce skills
-
----
-
-# 🛠️ Technical Skills
-
-### Salesforce
-
-- Salesforce Administration
-- Flow Builder
-- User Management
-- Profiles & Permission Sets
-- Data Security
-- Validation Rules
-- Reports & Dashboards
-- Lightning App Builder
-- Custom Objects
-- Data Import Wizard
-
-### Programming
-
-- JavaScript
-- React
-- HTML
-- CSS
-
-### Tools
-
-- Git
-- GitHub
-- VS Code
-- Microsoft Office
+- 🔭 **Currently:** Salesforce Developer & Agentforce Intern at **Clouding AI** *(Dec 2026 – Present)*
+- ⏮️ **Previously:** Salesforce Admin Intern at **Clouding AI** *(Aug 2026 – Sep 2026)*
+- 🏆 **Certified:** [Claude Certified Developer – Foundations (CCDV-F)](https://www.credly.com/badges/bf84e598-3423-48cc-848a-0bbf746e8baa/public_url) — **Anthropic** *(Nov 2026)*
+- 🎓 **Education:** B.Sc. in Computer and Information Sciences, **Zagazig University** *(2026 · GPA 3.2/4.0)*
+- 🌱 **Currently Deepening:** Agentforce, Prompt Builder, Apex Architecture, Triggers, Unit Testing & LWC
 
 ---
 
-# 🚀 Featured Projects
+## 🛠️ Technical Skills
 
-### 🌾 AgriSat AI
+### ☁️ Salesforce Development & AI
+`Apex` · `SOQL / SOSL` · `Apex Triggers` · `Unit Testing` · `Lightning Web Components (LWC)` · `Agentforce` · `Prompt Builder` · `Claude API` · `MCP Servers`
 
-AI-powered Smart Agriculture Platform using satellite imagery to:
+### ⚙️ Salesforce Administration
+`Flow Builder` · `User Management` · `Profiles & Permission Sets` · `OWD & Sharing Rules` · `Validation Rules` · `Reports & Dashboards` · `Lightning App Builder` · `Custom Objects` · `Data Import Wizard`
 
-- Detect agricultural fields
-- Classify rice crops
-- Identify crop growth stages
-- Support precision agriculture
-
----
-
-### ☁️ Salesforce Projects
-
-- Trailhead Challenges
-- Flow Builder Projects
-- Security Configuration
-- Reports & Dashboards
-- CRM Customization
+### 💻 Programming & Tools
+`JavaScript` · `React` · `C++` · `Python` · `HTML5` · `CSS3` · `Git & GitHub` · `VS Code` · `Salesforce CLI`
 
 ---
 
+## 🚀 Featured Projects
 
-# 📫 Connect With Me
+### 🌾 [AgriSat – AI-Powered Smart Agriculture Platform](https://github.com/mohamed-hassan-elwahsh/The-Graduation-Project-Smart-Agriculture)
+Graduation project combining **Computer Vision, Deep Learning, and Remote Sensing** to analyze satellite imagery:
+- Detect agricultural land and classify crop types
+- Monitor vegetation health and growth stages
+- Interactive analytics dashboard for precision agriculture
 
-- 💼 LinkedIn:
-  https://www.linkedin.com/in/mohamed-hassan-elwahsh
+### 💻 [C++ OOP Applications Collection](https://github.com/mohamed-hassan-elwahsh/projects-by-cpp)
+Hands-on object-oriented C++ applications including Car Rental System, HR Management System, Employee Management Application, Contact Book, and Book management demos.
 
-- ☁️ Trailhead:
-  https://www.salesforce.com/trailblazer/mohamed-hassan-elwahsh
-  
-- 📧 Email:
-  mohamedhassanmhe1@gmail.com
+### 🧩 [Problem Solving (Assiut Sheet — C++)](https://github.com/mohamed-hassan-elwahsh/assiut-problem-solving-cpp)
+Structured competitive programming practice covering fundamentals, algorithms, and data structures.
+
+---
+
+## 📫 Connect With Me
+
+- 💼 **LinkedIn:** [linkedin.com/in/mohamed-hassan-elwahsh](https://www.linkedin.com/in/mohamed-hassan-elwahsh)
+- ☁️ **Trailblazer:** [salesforce.com/trailblazer/mohamed-hassan-elwahsh](https://www.salesforce.com/trailblazer/mohamed-hassan-elwahsh)
+- 🏆 **Credly:** [credly.com/users/mohamed-hassan.ac705432](https://www.credly.com/users/mohamed-hassan.ac705432)
+- 📧 **Email:** [mohamedhassanmhe1@gmail.com](mailto:mohamedhassanmhe1@gmail.com)
 
 ---
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+⭐ *Always learning, building, and sharing in the Salesforce & AI ecosystem.*
 
 </div>
