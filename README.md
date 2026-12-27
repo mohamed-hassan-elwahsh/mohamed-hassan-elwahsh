@@ -68,7 +68,7 @@ Structured competitive programming practice covering fundamentals, algorithms, a
 
 - 💼 **LinkedIn:** [linkedin.com/in/mohamed-hassan-elwahsh](https://www.linkedin.com/in/mohamed-hassan-elwahsh)
 - ☁️ **Trailblazer:** [salesforce.com/trailblazer/mohamed-hassan-elwahsh](https://www.salesforce.com/trailblazer/mohamed-hassan-elwahsh)
-- 🏆 **Credly:** [credly.com/users/mohamed-hassan.ac705432](https://www.credly.com/users/mohamed-hassan.ac705432)
+- 🏆 **Credly:** [credly.com/users/mohamed-hassan-elwahsh](https://credly.com/users/mohamed-hassan-elwahsh)
 - 📧 **Email:** [mohamedhassanmhe1@gmail.com](mailto:mohamedhassanmhe1@gmail.com)
 
 ---
